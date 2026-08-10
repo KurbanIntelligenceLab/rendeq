@@ -1,5 +1,7 @@
 # Code release — "When Does Consensus Mean Correctness?"
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.05670-b31b1b.svg)](https://arxiv.org/abs/2608.05670)
+
 Code accompanying the paper "When Does Consensus Mean Correctness? Measuring
 the Agreement–Accuracy Coupling with Semantics-Preserving Re-Rendering." This
 is the generator, inference/scoring harness, and every analysis script that
@@ -139,6 +141,22 @@ like `/ephemeral/rendeq_data_v2/...` or `/ephemeral/results/...`. These are
 illustrative only, from the original development environment's scratch mount,
 and do not need to exist — point every script's `--manifest`, `--img-dir`,
 `--predictions`, etc. at wherever you generate and store your own data.
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@misc{khanbayov2026doesconsensusmeancorrectness,
+      title={When Does Consensus Mean Correctness? Measuring the Agreement-Accuracy Coupling with Semantics-Preserving Re-Rendering}, 
+      author={Rasul Khanbayov and Hasan Kurban},
+      year={2026},
+      eprint={2608.05670},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2608.05670}, 
+}
+```
 
 ## License
 
